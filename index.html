@@ -9,6 +9,7 @@
     />
     <meta name="theme-color" content="#10120f" />
     <title>Lectra — Your semester, understood</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -48,7 +49,10 @@
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="#waitlist">
-                Get early access <span aria-hidden="true">↗</span>
+                Get early access
+                <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 12 12 4M5 4h7v7" />
+                </svg>
               </a>
               <span class="spots-note"><span class="status-dot"></span> A few beta spots left</span>
             </div>
@@ -72,7 +76,11 @@
               <span class="card-check">✓</span>
             </div>
             <div class="visualizer-card card-right" aria-hidden="true">
-              <span class="note-icon">✳</span>
+              <span class="note-icon">
+                <svg class="icon-spark" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 2.5 11.7 8.3 17.5 10 11.7 11.7 10 17.5 8.3 11.7 2.5 10 8.3 8.3 10 2.5Z" />
+                </svg>
+              </span>
               <span><b>Chapter 04</b><small>Neural networks</small></span>
               <span class="card-lines"><i></i><i></i><i></i></span>
             </div>
@@ -144,10 +152,20 @@
                 </select>
               </label>
               <button class="button button-submit" id="submit-button" type="submit">
-                <span class="button-label">Request early access <span aria-hidden="true">→</span></span>
+                <span class="button-label">
+                  Request early access
+                  <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 12 12 4M5 4h7v7" />
+                  </svg>
+                </span>
                 <span class="spinner" aria-hidden="true"></span>
               </button>
-              <p class="form-privacy"><span>✦</span> No spam. Just your invite when it's ready.</p>
+              <p class="form-privacy">
+                <svg class="icon-spark" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 2.5 11.7 8.3 17.5 10 11.7 11.7 10 17.5 8.3 11.7 2.5 10 8.3 8.3 10 2.5Z" />
+                </svg>
+                No spam. Just your invite when it's ready.
+              </p>
               <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             </form>
             <div class="success-panel" id="success-panel" hidden>
@@ -186,7 +204,11 @@
               <p>Record the whole lecture without Wi-Fi. Upload when you're home; nothing gets left behind.</p>
             </article>
             <article class="step-card fade-up">
-              <div class="step-top"><span class="step-number">03</span><span class="step-icon book-icon" aria-hidden="true">✳</span></div>
+              <div class="step-top"><span class="step-number">03</span><span class="step-icon book-icon" aria-hidden="true">
+                <svg class="icon-spark" viewBox="0 0 20 20" fill="none">
+                  <path d="M10 2.5 11.7 8.3 17.5 10 11.7 11.7 10 17.5 8.3 11.7 2.5 10 8.3 8.3 10 2.5Z" />
+                </svg>
+              </span></div>
               <div class="step-art book-art" aria-hidden="true">
                 <div class="book-page"><b>Week 04</b><span>Neural networks</span><i></i><i></i><i class="short"></i><span class="page-mark">04</span></div>
                 <div class="book-page behind"><b>Week 03</b><span>Machine learning</span><i></i><i></i><i class="short"></i></div>
@@ -205,13 +227,16 @@
             <p>Tap through the journey from syllabus to a study manual that actually makes sense.</p>
             <div class="demo-steps" role="group" aria-label="Product demo steps">
               <button class="demo-step is-active" type="button" aria-pressed="true" data-demo-step="0">
-                <span>01</span><span><b>Start with your syllabus</b><small>Lectra learns what matters</small></span><i>↗</i>
+                <span>01</span><span><b>Start with your syllabus</b><small>Lectra learns what matters</small></span>
+                <svg class="icon-arrow demo-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" /></svg>
               </button>
               <button class="demo-step" type="button" aria-pressed="false" data-demo-step="1">
-                <span>02</span><span><b>Record, even offline</b><small>Never miss the good stuff</small></span><i>↗</i>
+                <span>02</span><span><b>Record, even offline</b><small>Never miss the good stuff</small></span>
+                <svg class="icon-arrow demo-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" /></svg>
               </button>
               <button class="demo-step" type="button" aria-pressed="false" data-demo-step="2">
-                <span>03</span><span><b>Build your semester book</b><small>Every lecture, connected</small></span><i>↗</i>
+                <span>03</span><span><b>Build your semester book</b><small>Every lecture, connected</small></span>
+                <svg class="icon-arrow demo-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" /></svg>
               </button>
             </div>
           </div>
@@ -225,7 +250,7 @@
                 <p id="demo-description">Your course outline becomes the map for everything you learn this semester.</p>
                 <div class="document-rule"></div>
                 <div class="document-topic"><span class="topic-dot"></span><span><b id="demo-topic-title">Cell structure &amp; function</b><small id="demo-topic-detail">Week 01 · Key concepts identified</small></span><span class="topic-check">✓</span></div>
-                <div class="document-topic"><span class="topic-dot muted"></span><span><b id="demo-topic-title-2">Genetics &amp; inheritance</b><small id="demo-topic-detail-2">Week 02 · Ready for your lecture</small></span><span class="topic-chevron">↗</span></div>
+                <div class="document-topic"><span class="topic-dot muted"></span><span><b id="demo-topic-title-2">Genetics &amp; inheritance</b><small id="demo-topic-detail-2">Week 02 · Ready for your lecture</small></span><svg class="icon-arrow topic-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" /></svg></div>
                 <div class="document-topic topic-future"><span class="topic-dot muted"></span><span><b id="demo-topic-title-3">Evolutionary biology</b><small id="demo-topic-detail-3">Week 03 · Coming up</small></span></div>
                 <div class="preview-progress"><span><i id="demo-progress"></i></span><small id="demo-progress-label">SYLLABUS ADDED · 1 OF 12 WEEKS</small></div>
               </div>
@@ -235,9 +260,18 @@
         </section>
 
         <section class="closing-cta section-wrap fade-up">
-          <span class="closing-star" aria-hidden="true">✳</span>
+          <span class="closing-star" aria-hidden="true">
+            <svg class="icon-spark" viewBox="0 0 32 32" fill="none">
+              <path d="M16 3 19.2 12.8 29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2L16 3Z" />
+            </svg>
+          </span>
           <p>Lecture over. Learning just getting started.</p>
-          <a class="button button-primary" href="#waitlist">Save me a spot <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#waitlist">
+            Save me a spot
+            <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 12 12 4M5 4h7v7" />
+            </svg>
+          </a>
         </section>
       </main>
 

@@ -247,8 +247,14 @@ h2,
   box-shadow: 0 8px 30px rgba(183, 230, 59, 0.24);
 }
 
-.button-primary > span {
-  font-size: 16px;
+.icon-arrow {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
 }
 
 .spots-note {
@@ -776,8 +782,11 @@ h2,
   gap: 11px;
 }
 
-.button-label > span {
-  font-size: 17px;
+.icon-spark {
+  width: 13px;
+  height: 13px;
+  flex: 0 0 auto;
+  fill: currentColor;
 }
 
 .spinner {
@@ -805,8 +814,10 @@ h2,
   text-align: center;
 }
 
-.form-privacy span {
-  padding-right: 4px;
+.form-privacy .icon-spark {
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
   color: #bbc896;
 }
 
@@ -931,6 +942,11 @@ h2,
   background: rgba(215, 255, 98, 0.065);
   color: var(--lime);
   font-size: 15px;
+}
+
+.step-icon .icon-spark {
+  width: 14px;
+  height: 14px;
 }
 
 .audio-icon {
@@ -1198,15 +1214,19 @@ h2,
   font-size: 9px;
 }
 
-.demo-step > i {
+.demo-arrow {
+  width: 13px;
+  height: 13px;
   color: #7d8772;
-  font-size: 12px;
-  font-style: normal;
   opacity: 0;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
   transition: opacity 180ms ease;
 }
 
-.demo-step.is-active > i {
+.demo-step.is-active .demo-arrow {
   color: var(--lime);
   opacity: 1;
 }
@@ -1379,7 +1399,13 @@ h2,
 }
 
 .topic-chevron {
+  width: 13px;
+  height: 13px;
   color: #89937f;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
 }
 
 .topic-future {
@@ -1454,8 +1480,17 @@ h2,
 }
 
 .closing-star {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
   color: var(--lime);
-  font-size: 30px;
+}
+
+.closing-star .icon-spark {
+  width: 29px;
+  height: 29px;
 }
 
 .closing-cta p {
@@ -1839,7 +1874,13 @@ h2,
   }
 
   .closing-star {
-    font-size: 24px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .closing-star .icon-spark {
+    width: 24px;
+    height: 24px;
   }
 
   .closing-cta p {
