@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lectra turns your offline lecture recordings into a syllabus-aware textbook that builds throughout the semester."
+    />
+    <meta name="theme-color" content="#10120f" />
+    <title>Lectra — Your semester, understood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Lectra home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M5 18.5V13.5M10.5 24V8M16 20V12M21.5 26V6M27 18V14" />
+            </svg>
+          </span>
+          <span>lectra<span class="brand-period">.</span></span>
+        </a>
+        <a class="beta-pill" href="#waitlist">
+          <span class="status-dot" aria-hidden="true"></span>
+          Private beta <span class="pill-separator">·</span> Limited spots
+        </a>
+      </nav>
+
+      <main>
+        <section class="hero section-wrap" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Your semester, understood</p>
+            <h1 id="hero-title">
+              Stop writing everything down.
+              <span>Start building your textbook.</span>
+            </h1>
+            <p class="hero-description">
+              Upload your syllabus first so AI knows what matters. Record lectures offline,
+              upload at home, and watch your study manual build itself week after week.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#waitlist">
+                Get early access <span aria-hidden="true">↗</span>
+              </a>
+              <span class="spots-note"><span class="status-dot"></span> A few beta spots left</span>
+            </div>
+            <div class="proof-row" aria-label="Product highlights">
+              <span><span class="check-mark">✓</span> Works offline</span>
+              <span><span class="check-mark">✓</span> Syllabus-aware</span>
+              <span><span class="check-mark">✓</span> Built week by week</span>
+            </div>
+          </div>
+
+          <div class="visualizer-wrap" aria-label="Animated visualization of audio becoming organized lecture notes">
+            <div class="visualizer-glow" aria-hidden="true"></div>
+            <div class="visualizer-topline">
+              <span class="live-indicator"><i></i> LECTURE IN PROGRESS</span>
+              <span class="audio-time">WEEK 04 <b>·</b> 48:32</span>
+            </div>
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="visualizer-card card-left" aria-hidden="true">
+              <span class="mini-icon">◉</span>
+              <span><b>Audio captured</b><small>Offline recording</small></span>
+              <span class="card-check">✓</span>
+            </div>
+            <div class="visualizer-card card-right" aria-hidden="true">
+              <span class="note-icon">✳</span>
+              <span><b>Chapter 04</b><small>Neural networks</small></span>
+              <span class="card-lines"><i></i><i></i><i></i></span>
+            </div>
+            <div class="visualizer-caption">
+              <span class="caption-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              <span>From lecture audio to <b>clear understanding</b></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="waitlist-section section-wrap" id="waitlist" aria-labelledby="waitlist-title">
+          <div class="waitlist-intro fade-up">
+            <p class="eyebrow"><span></span> Get in before the semester does</p>
+            <h2 id="waitlist-title">Make this your<br /><span>best semester yet.</span></h2>
+            <p>Join students shaping a calmer, smarter way to learn. Tell us a little about your setup.</p>
+            <div class="waitlist-social-proof">
+              <div class="avatar-stack" aria-hidden="true"><i>J</i><i>A</i><i>M</i><i>+</i></div>
+              <span><b>Early access is limited</b><small>Be first in line when your batch opens.</small></span>
+            </div>
+          </div>
+
+          <div class="form-card fade-up">
+            <div class="form-card-heading">
+              <div>
+                <p class="form-kicker">LECTRA PRIVATE BETA</p>
+                <h3>Request your invite</h3>
+              </div>
+              <span class="lock-icon" aria-label="Your details stay private">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="4" y="8.5" width="12" height="9" rx="2" />
+                  <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5M10 12v2" />
+                </svg>
+              </span>
+            </div>
+            <form id="waitlist-form">
+              <label class="field">
+                <span>Email address <b>*</b></span>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@university.edu" required />
+              </label>
+              <label class="field">
+                <span>University or institution <b>*</b></span>
+                <input id="university" name="university" type="text" autocomplete="organization" placeholder="University of Ghana, KNUST, MIT..." required />
+              </label>
+              <div class="field-row">
+                <label class="field">
+                  <span>What are you studying?</span>
+                  <input id="course" name="course" type="text" placeholder="e.g. Bsc. Information Technology" />
+                </label>
+                <label class="field">
+                  <span>Your device</span>
+                  <select id="device" name="device">
+                    <option value="" selected disabled>Select device</option>
+                    <option value="iPhone">iPhone</option>
+                    <option value="Android">Android</option>
+                    <option value="Laptop">Laptop</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </label>
+              </div>
+              <label class="field">
+                <span>What feels fair to pay?</span>
+                <select id="price" name="price">
+                  <option value="" selected disabled>Choose your price</option>
+                  <option value="Free only">Free only</option>
+                  <option value="$10 / GHS 100">$10 per month</option>
+                  <option value="$20 / GHS 200">$20 per month</option>
+                  <option value="$30">$30 per month</option>
+                  <option value="Other">I'd pay something else</option>
+                </select>
+              </label>
+              <button class="button button-submit" id="submit-button" type="submit">
+                <span class="button-label">Request early access <span aria-hidden="true">→</span></span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-privacy"><span>✦</span> No spam. Just your invite when it's ready.</p>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="success-panel" id="success-panel" hidden>
+              <span class="success-icon" aria-hidden="true">✓</span>
+              <h3>You're on the list!</h3>
+              <p>We'll reach out as soon as your batch opens.</p>
+              <p class="queue-position" id="queue-position"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="how-section section-wrap" aria-labelledby="how-title">
+          <div class="section-heading fade-up">
+            <p class="eyebrow"><span></span> A better way to keep up</p>
+            <h2 id="how-title">Your course, <span>in context.</span></h2>
+            <p>Less frantic note-taking. More actually getting it.</p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card fade-up">
+              <div class="step-top"><span class="step-number">01</span><span class="step-icon syllabus-icon" aria-hidden="true">≡</span></div>
+              <div class="step-art syllabus-art" aria-hidden="true">
+                <div class="paper-sheet"><span class="sheet-title"></span><i></i><i></i><i class="short"></i><span class="highlight-line"></span><i></i></div>
+                <span class="art-caption">COURSE SYLLABUS.PDF</span>
+              </div>
+              <h3>Syllabus-first filtering</h3>
+              <p>Share your syllabus so Lectra knows what your professor cares about—and what to focus on.</p>
+            </article>
+            <article class="step-card fade-up">
+              <div class="step-top"><span class="step-number">02</span><span class="step-icon audio-icon" aria-hidden="true">◖</span></div>
+              <div class="step-art audio-art" aria-hidden="true">
+                <div class="record-button"><span></span></div>
+                <div class="audio-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <span class="art-caption">RECORD NOW · UPLOAD LATER</span>
+              </div>
+              <h3>Offline audio support</h3>
+              <p>Record the whole lecture without Wi-Fi. Upload when you're home; nothing gets left behind.</p>
+            </article>
+            <article class="step-card fade-up">
+              <div class="step-top"><span class="step-number">03</span><span class="step-icon book-icon" aria-hidden="true">✳</span></div>
+              <div class="step-art book-art" aria-hidden="true">
+                <div class="book-page"><b>Week 04</b><span>Neural networks</span><i></i><i></i><i class="short"></i><span class="page-mark">04</span></div>
+                <div class="book-page behind"><b>Week 03</b><span>Machine learning</span><i></i><i></i><i class="short"></i></div>
+                <span class="art-caption">ONE LIVING STUDY GUIDE</span>
+              </div>
+              <h3>Your textbook, built weekly</h3>
+              <p>Lectra connects each lecture to the last, creating one clear, searchable study manual.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="demo-section section-wrap" aria-labelledby="demo-title">
+          <div class="demo-copy fade-up">
+            <p class="eyebrow"><span></span> See the semester take shape</p>
+            <h2 id="demo-title">One course.<br /><span>One growing study guide.</span></h2>
+            <p>Tap through the journey from syllabus to a study manual that actually makes sense.</p>
+            <div class="demo-steps" role="group" aria-label="Product demo steps">
+              <button class="demo-step is-active" type="button" aria-pressed="true" data-demo-step="0">
+                <span>01</span><span><b>Start with your syllabus</b><small>Lectra learns what matters</small></span><i>↗</i>
+              </button>
+              <button class="demo-step" type="button" aria-pressed="false" data-demo-step="1">
+                <span>02</span><span><b>Record, even offline</b><small>Never miss the good stuff</small></span><i>↗</i>
+              </button>
+              <button class="demo-step" type="button" aria-pressed="false" data-demo-step="2">
+                <span>03</span><span><b>Build your semester book</b><small>Every lecture, connected</small></span><i>↗</i>
+              </button>
+            </div>
+          </div>
+          <div class="demo-preview fade-up" aria-live="polite">
+            <div class="preview-topbar"><span class="preview-brand"><span class="brand-mark small"><svg viewBox="0 0 32 32" fill="none"><path d="M5 18.5V13.5M10.5 24V8M16 20V12M21.5 26V6M27 18V14" /></svg></span>lectra</span><span class="preview-status"><i></i> YOUR STUDY SPACE</span></div>
+            <div class="preview-content">
+              <div class="preview-sidebar"><i class="selected"></i><i></i><i></i><i></i></div>
+              <div class="preview-document">
+                <div class="document-meta" id="demo-meta">COURSE OVERVIEW · BIO 201</div>
+                <h3 id="demo-heading">A syllabus that works for you.</h3>
+                <p id="demo-description">Your course outline becomes the map for everything you learn this semester.</p>
+                <div class="document-rule"></div>
+                <div class="document-topic"><span class="topic-dot"></span><span><b id="demo-topic-title">Cell structure &amp; function</b><small id="demo-topic-detail">Week 01 · Key concepts identified</small></span><span class="topic-check">✓</span></div>
+                <div class="document-topic"><span class="topic-dot muted"></span><span><b id="demo-topic-title-2">Genetics &amp; inheritance</b><small id="demo-topic-detail-2">Week 02 · Ready for your lecture</small></span><span class="topic-chevron">↗</span></div>
+                <div class="document-topic topic-future"><span class="topic-dot muted"></span><span><b id="demo-topic-title-3">Evolutionary biology</b><small id="demo-topic-detail-3">Week 03 · Coming up</small></span></div>
+                <div class="preview-progress"><span><i id="demo-progress"></i></span><small id="demo-progress-label">SYLLABUS ADDED · 1 OF 12 WEEKS</small></div>
+              </div>
+            </div>
+            <div class="preview-footer"><span><i></i> Your notes stay yours</span><span>LECTRA BETA <b>·</b> 2026</span></div>
+          </div>
+        </section>
+
+        <section class="closing-cta section-wrap fade-up">
+          <span class="closing-star" aria-hidden="true">✳</span>
+          <p>Lecture over. Learning just getting started.</p>
+          <a class="button button-primary" href="#waitlist">Save me a spot <span aria-hidden="true">↗</span></a>
+        </section>
+      </main>
+
+      <footer class="site-footer section-wrap">
+        <a class="brand footer-brand" href="#" aria-label="Lectra home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 18.5V13.5M10.5 24V8M16 20V12M21.5 26V6M27 18V14" /></svg></span>
+          <span>lectra<span class="brand-period">.</span></span>
+        </a>
+        <p>Built by a student-engineer who hates taking notes in class.</p>
+        <span class="footer-copy">© 2026 LECTRA</span>
+      </footer>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
